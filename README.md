@@ -6,7 +6,9 @@
 
 I architect, build and own enterprise-grade applications end to end — from Fortune 500 platform engineering and distributed systems to production AI agents.
 
-🌐 [tundeabolaji.info](https://tundeabolaji.info) · 💼 [LinkedIn](https://www.linkedin.com/in/olusegun-abolaji-a54b6b50) · ✉️ [babatunde.abolaji@outlook.com](mailto:babatunde.abolaji@outlook.com)
+📍 **Frisco, Texas** · Open to Principal Full Stack, Platform Engineering and Agentic AI roles, remote or hybrid.
+
+🌐 [tundeabolaji.info](https://tundeabolaji.info) · 📄 [Resume (PDF)](https://tundeabolaji.info/resume/Tunde-Abolaji-Resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/olusegun-abolaji-a54b6b50) · ✉️ [babatunde.abolaji@outlook.com](mailto:babatunde.abolaji@outlook.com)
 
 | 20+ | 3 | 99.9% | 1M+ |
 | --- | --- | --- | --- |
@@ -14,7 +16,7 @@ I architect, build and own enterprise-grade applications end to end — from For
 
 ## About
 
-Principal-level Full Stack Engineer with 20+ years of experience independently architecting, building and owning enterprise-grade applications end to end, spanning Fortune 500 platform engineering, distributed systems design and AI-driven agentic systems. Proven record consolidating fragmented systems in regulated financial services and other enterprise environments, with emphasis on reliability, security and autonomous ownership.
+Principal-level Full Stack Engineer with 20+ years of experience independently architecting, building and owning enterprise-grade applications end to end, spanning Fortune 500 platform engineering, distributed systems design and AI-driven agentic systems. Deep expertise across React, Angular, Node.js/NestJS, Java/Spring Boot, Python/FastAPI and multi-cloud infrastructure on AWS, GCP and Azure. Architecture strengths include API-first design with idempotency, versioning, pagination and rate limiting; OAuth 2.0, OpenID Connect and zero-trust identity; event-driven microservices with messaging, sagas and the transactional outbox; layered caching; Kubernetes and Terraform platform engineering; and production RAG and agentic AI systems with tool use, MCP integration, evaluation, guardrails and observability. Proven record consolidating fragmented systems in regulated financial services and other enterprise environments, with emphasis on reliability, security and autonomous ownership.
 
 ### What I bring
 
@@ -27,84 +29,106 @@ Principal-level Full Stack Engineer with 20+ years of experience independently a
 
 ### Agora Data Inc
 
-**Senior Full Stack Engineer** · Arlington, TX · 08/2025 — Present
+**Senior Full Stack Engineer** (Direct Hire) · Arlington, TX · 08/2025 — Present
 
-Architected and built the Core Tools platform from the ground up, consolidating multiple backend services into one internal product.
+Independently architected and built the Core Tools platform from the ground up, consolidating multiple backend services into a unified internal product using React, Next.js, Node.js (Express), MySQL and GraphQL/Apollo on AWS (ECS, RDS Aurora MySQL, CloudWatch).
 
-- Designed the API platform orchestrating 5+ microservices as a single pane of glass, with idempotent writes, versioning, rate limiting and webhook patterns.
-- Built a production RAG pipeline with Pinecone for documentation search and AI-assisted troubleshooting, reducing time to resolution for support tickets.
-- Designed agentic AI workflows with state, memory, guardrails and human approval, accelerating feature delivery by 40%.
+- Designed the API platform and integration layer orchestrating 5+ microservices as a single pane of glass, applying API-first contracts, idempotent write operations, pagination, versioning, rate limiting, structured errors and webhook patterns for downstream automation.
+- Implemented centralized identity with Auth0 and Okta using OpenID Connect, JWT validation and role-based access control, with least-privilege service-to-service authorization.
+- Built backend microservices in Python/FastAPI and Node.js backed by MySQL, PostgreSQL and Redis cache-aside caching, using RabbitMQ event-driven messaging with idempotent consumers, retry and dead-letter handling, and outbox-style reliable event publication.
 
-<sub>React · Next.js · Node.js · GraphQL · FastAPI · AWS ECS · Pinecone</sub>
+<sub>React · Next.js · Node.js (Express) · MySQL · GraphQL/Apollo · Python/FastAPI · PostgreSQL · Redis · RabbitMQ · Auth0 · Okta · AWS ECS · RDS Aurora MySQL · CloudWatch · Docker · Terraform · GitHub Actions · OpenTelemetry · Prometheus · Grafana · Sentry · Pinecone · Claude Code · Cursor · GitHub Copilot · Airflow · Astronomer · Jest · Cypress</sub>
 
 ### Capital One
 
-**Principal Full Stack Engineer, Financial Services** · Richmond, VA · Remote · 08/2024 — 05/2025
+**Principal Full Stack Engineer, Financial Services** (Contract) · Richmond, VA (Remote) · 08/2024 — 05/2025
 
-Led a modernization initiative consolidating three legacy Java systems into a unified platform for SOX compliance and assessment intake.
+Led a legacy modernization initiative consolidating three legacy Java systems into a unified React, Node.js and MySQL platform for SOX compliance and assessment intake, with a 99.9% uptime SLA.
 
-- Delivered a unified React, Node.js and MySQL platform with a 99.9% uptime SLA.
-- Designed integrations connecting Workday, internal audit tools and legacy databases into a single source of truth.
-- Implemented zero-trust identity with MFA, OAuth 2.0/OIDC and comprehensive audit logging for SOX compliance.
+- Designed API integration connecting Workday, internal audit tools and legacy databases as a single source of truth, applying versioned REST contracts, idempotent intake submissions, pagination, rate limiting, audit-ready error handling and webhook/event notifications.
+- Implemented zero-trust identity with multi-factor authentication, OAuth 2.0/OpenID Connect, JWT, role-based access and comprehensive audit logging for SOX compliance, plus automated vulnerability scanning in CI/CD.
+- Engineered Node.js/NestJS and Java/Spring Boot microservices on AWS EKS with horizontal pod autoscaling, MySQL (RDS Aurora) with TypeORM, PostgreSQL audit logs and Redis session and query caching using cache-aside invalidation.
 
-<sub>React · NestJS · Spring Boot · AWS EKS · Aurora · Redis</sub>
+<sub>React · TypeScript · Redux Toolkit · Angular 18 · Node.js/NestJS · Java/Spring Boot · MySQL (RDS Aurora) · TypeORM · PostgreSQL · Redis · AWS EKS · Workday · Docker · Kubernetes · Terraform · GitHub Actions · GitLab CI · OpenTelemetry · CloudWatch · Splunk · New Relic</sub>
 
 ### Roche Diagnostics
 
-**Lead Software Architect** · Remote · 07/2023 — 07/2024
+**Lead Software Architect** (Contract) · Remote · 07/2023 — 07/2024
 
-Architected a multi-tenant App Registry and third-party integration platform from scratch.
+Independently architected a multi-tenant App Registry and third-party integration platform from scratch using React, Node.js (Express), MySQL and AWS (Lambda, RDS, S3, API Gateway).
 
-- Designed the integration framework for 20+ third-party systems with OAuth 2.0, versioned contracts and signed webhook orchestration.
-- Applied circuit breaker, bulkhead and retry-with-backoff patterns to contain downstream failures.
-- Built a reusable React component library with Storybook that cut new feature development time by 30%.
+- Designed the API integration framework for 20+ third-party systems with OAuth 2.0 authentication, API keys, rate limiting, versioned contracts, idempotent registration operations, pagination and webhook orchestration with signed payloads, retries and dead-letter handling.
+- Applied circuit breaker, timeout, bulkhead and retry-with-backoff patterns to contain downstream failures, with event-driven notifications through queues for partner lifecycle changes.
+- Built serverless backend services on Lambda and API Gateway with DynamoDB/S3-backed workflows where appropriate, concurrent processing controls and infrastructure defined as code.
 
-<sub>React · Node.js · MySQL · AWS Lambda · API Gateway</sub>
+<sub>React · Node.js (Express) · MySQL · AWS Lambda · RDS · S3 · API Gateway · DynamoDB · OAuth 2.0 · Storybook</sub>
 
-### SaskTel & prior engagements
+### SaskTel and Prior Engagements
 
-**Senior Full Stack Developer** · Nigeria · Canada · United States · 09/2008 — 06/2020
+**Senior Full Stack Developer** (SaskTel (Direct Hire); Contract: Most G Solutions, TD Bank, Great-West Lifeco, 7-Eleven, USAA, Verizon) · Multiple Locations · 09/2008 — 06/2020
 
-Enterprise and consumer applications across telecommunications, financial services, retail, insurance and asset management — for SaskTel, TD Bank, Great-West Lifeco, 7-Eleven, USAA and Verizon.
+Built enterprise and consumer applications with React, Angular, Node.js, MySQL, Java and AWS across telecommunications, financial services, retail, insurance and asset management in Nigeria, Canada and the United States.
 
-- Designed RESTful APIs and integrations to legacy and third-party systems that later scaled into API platform work.
-- Delivered CI/CD pipelines, infrastructure as code and automated testing as cloud-native practices matured.
-- Built the distributed systems, database and reliability foundation behind later principal and agentic AI roles.
+- Designed RESTful APIs and service integrations to legacy and third-party systems, with authentication, authorization, pagination, error handling and versioning discipline that later scaled into API platform work.
+- Implemented database design, query optimization, caching, background job processing and integration patterns for high-volume operational systems.
+- Delivered CI/CD pipelines, infrastructure as code, automated testing and production support across Docker and Kubernetes environments as cloud-native practices matured.
 
-<sub>React · Angular · Node.js · Java · MySQL · AWS</sub>
+<sub>React · Angular · Node.js · MySQL · Java · AWS · Docker · Kubernetes</sub>
 
 ## Selected engagements
 
-*Lead Full Stack Engineer · Independent contract · 07/2020 — 06/2023*
+*Lead Full Stack Engineer · Independent Contract Engagements · 07/2020 — 06/2023*
 
 | Client | Project | What I built | Result |
 | --- | --- | --- | --- |
 | **JPMorgan Chase** | Business Banking 2.0 | Core microservices and React UI for corporate client profiles, transactions and account management, with a Salesforce integration layer. | Blue/green on AWS & Kubernetes |
-| **PwC** | Form Builder & Cloud Migration | A dynamic Form Builder, plus migration of on-premise apps to AWS EKS and a Golang Kubernetes Operator for secrets sync. | 50+ applications |
+| **PwC** | Form Builder and Cloud Migration | A dynamic Form Builder, plus migration of on-premise apps to AWS EKS and a Golang Kubernetes Operator for secrets sync. | 50+ applications |
 | **Amazon AWS** | Logistics IoT Tracking | Event-driven real-time tracking with Node.js orchestrating S3, Lambda, SQS and DynamoDB at sub-second latency. | 1M+ beacon events / day |
 | **Intuit** | Internal DevPortal | A widget-based React system consolidating AWS IAM interfaces, with ArgoCD GitOps and Snyk SAST in CI/CD. | 25% faster · 100+ teams |
 | **AT&T** | FirstNet | Core features for the nationwide first-responder platform on React, Node.js, Spring Boot and Kubernetes. | Mission-critical services |
+
+## Currently building
+
+### MCP for this portfolio
+
+*In development* · An MCP server that will let Claude and other AI models query this portfolio's information through typed tools, instead of scraping the page.
+
+- Tools for profile, experience, engagements, skill search and job-description fit, built from the same data as tundeabolaji.info.
+- Typed inputs and outputs validated with Zod, with rate limiting and tracing for each tool call.
+- To be served from AWS Lambda at mcp.tundeabolaji.info.
+- Separate from the Ask assistant on tundeabolaji.info, which will answer through its own regular API.
+
+<sub>NestJS · @nestjs/mcp · Zod · TypeScript · AWS Lambda · OpenTelemetry</sub>
+
+## Key qualifications
+
+- Principal/Lead full stack and platform engineer who independently owns products end to end, fitting Principal Full Stack, Platform Engineering and Agentic AI roles.
+- Architecture depth across API design and identity, event-driven microservices, caching, cloud scaling, Kubernetes, Terraform, serverless and concurrency.
+- Production AI experience across RAG, hybrid retrieval, vector databases, agentic workflows, MCP tool integration, evaluation, guardrails and observability.
+- Multi-cloud expertise across AWS, GCP and Azure, with React, Angular, Node.js/NestJS, Java/Spring Boot and Python/FastAPI.
+- Regulated industry experience at Capital One, JPMorgan Chase and PwC, including SOX compliance, zero-trust security and audit-ready systems.
+- Strong SRE and observability focus with OpenTelemetry, Prometheus, Grafana, distributed tracing and autoscaling, paired with clear communication and autonomous delivery.
 
 ## Expertise
 
 | Area | Tools and practices |
 | --- | --- |
-| **Core Stack** | React 19, Angular 18+, Node.js 22 LTS, NestJS, Java 21 / Spring Boot 3, Python 3.12 / FastAPI, PostgreSQL, MySQL, GraphQL |
-| **Frontend** | Next.js, TypeScript 5, Server Components, Redux Toolkit, TanStack Query, NgRx, Storybook, Tailwind CSS |
-| **Backend & Architecture** | Express, Fastify, Spring Security, Django, Celery, Kafka, RabbitMQ, SQS/SNS, Sagas, Circuit breakers, Serverless |
-| **API Design & Identity** | OpenAPI contracts, Idempotency keys, Cursor pagination, Signed webhooks, OAuth 2.0, OIDC, SAML, Auth0, Okta, Entra ID |
-| **Data & Caching** | DynamoDB, MongoDB, Redis, Layered caching, Prisma, TypeORM, Hibernate/JPA, Read replicas, Sharding |
-| **AI & Agentic Engineering** | RAG, Hybrid search, Reranking, Pinecone, pgvector, Weaviate, LangChain, LangGraph-style agents, MCP, Evaluation harnesses, Guardrails |
-| **Cloud & Delivery** | AWS (ECS, EKS, Lambda, Bedrock), GCP (Cloud Run, GKE, Vertex AI), Azure (AKS, Azure OpenAI), Kubernetes, Terraform, AWS CDK, GitHub Actions, ArgoCD/GitOps |
-| **Reliability & Observability** | SRE practices, OpenTelemetry, Prometheus, Grafana, CloudWatch, Splunk, New Relic, Sentry, Distributed tracing |
-| **Automation, Testing & Security** | Airflow, Astronomer, Jest, Cypress, React Testing Library, JUnit 5, JMeter, SOX compliance, SAST/DAST |
+| **Core Stack** | React 19, Angular 18+ (Standalone Components, Signals, RxJS), Node.js 22 LTS, NestJS, Java 21 / Spring Boot 3, Python 3.12 / FastAPI, MySQL, PostgreSQL, RESTful APIs, GraphQL, API integration and orchestration |
+| **Frontend** | React (Hooks, Context API, Server Components, Suspense), Next.js, TypeScript 5, Redux Toolkit, TanStack Query, Angular, NgRx, Storybook, Tailwind CSS, responsive and adaptive design |
+| **Backend and Architecture** | Node.js (Express, NestJS, Fastify), Java (Spring Boot, Spring Security, Spring Data JPA), Python (FastAPI, Django, Pydantic, Celery), GraphQL/Apollo, modular monolith and microservices architecture, API gateway and backend-for-frontend patterns, event-driven architecture, Kafka, RabbitMQ, SQS/SNS, pub/sub, sagas, transactional outbox, idempotent consumers, circuit breakers, serverless (AWS Lambda, Azure Functions, GCP Cloud Functions), concurrency, worker pools and backpressure |
+| **API Design and Identity** | REST API design, idempotency keys, cursor and offset pagination, filtering and sorting, versioning, rate limiting, structured error handling, OpenAPI contracts, webhook architecture with signed payloads and retries, OAuth 2.0, OpenID Connect, JWT, SSO, SAML, Auth0, Okta, Azure AD/Entra ID, role-based access control, zero-trust architecture |
+| **Databases, Caching and Data** | MySQL, PostgreSQL, DynamoDB, MongoDB, Redis, layered caching (CDN, application, distributed and database cache), cache-aside and write-through patterns, cache invalidation, TypeORM, Sequelize, Prisma, Hibernate/JPA, data modeling, query and index optimization, connection pooling, read replicas, sharding |
+| **AI and Agentic Engineering** | Production LLM application architecture, RAG, hybrid keyword and vector search, reranking, embeddings and semantic search, vector databases (Pinecone, pgvector, Weaviate), LangChain, LangGraph-style stateful agent workflows, MCP tool integration, LLM orchestration and tool calling, agent memory and state, human-in-the-loop approval, guardrails, evaluation harnesses, prompt and context engineering, Claude, GitHub Copilot, OpenAI Codex, Cursor, AI code review and hallucination detection |
+| **Cloud, Platform and Delivery** | AWS (Lambda, ECS, EKS, S3, RDS/Aurora, DynamoDB, API Gateway, Step Functions, SQS/SNS, CloudWatch, IAM, VPC, Route 53, Bedrock), GCP (Cloud Run, GKE, Cloud Functions, BigQuery, Pub/Sub, Cloud SQL, Vertex AI), Azure (App Service, AKS, Azure Functions, Cosmos DB, Entra ID, Azure OpenAI), Docker, Kubernetes (HPA, KEDA), Terraform, CloudFormation, AWS CDK, GitHub Actions, GitLab CI, Jenkins, ArgoCD/GitOps, blue/green and rolling deployments |
+| **Reliability and Observability** | SRE practices, distributed systems design, high availability and fault tolerance, autoscaling, load and performance testing, capacity planning, OpenTelemetry, Prometheus, Grafana, CloudWatch, Splunk, New Relic, Sentry, distributed tracing, structured logging, alerting |
+| **Automation, Testing and Security** | Apache Airflow and Astronomer DAG design, workflow orchestration, document pipelines (S3, SFTP, LaserFiche), Jest, Cypress, React Testing Library, JUnit 5, Mockito, Postman/Insomnia, JMeter, SOX compliance, SAST/DAST, secrets management |
 
 ## Credentials
 
-- 🏅 AWS Certified Solutions Architect — Professional (July 2020)
-- 🏅 Microsoft Certified: Azure Solutions Architect Expert (July 2020)
-- 🎓 BSc, Computer Science and Engineering, Obafemi Awolowo University, Ile Ife, Nigeria, 2008 (IQAS Verified)
+- 🏅 AWS Certified Solutions Architect, Professional (Earned July 2020)
+- 🏅 Microsoft Certified: Azure Solutions Architect Expert (Earned July 2020)
+- 🎓 Bachelor of Science (BSc) in Computer Science and Engineering, Obafemi Awolowo University, Ile Ife, Nigeria, 2008 (IQAS Verified)
 
 ---
 
-Open to principal, platform engineering and agentic AI roles. The fastest way to reach me is [babatunde.abolaji@outlook.com](mailto:babatunde.abolaji@outlook.com). More at [tundeabolaji.info](https://tundeabolaji.info).
+Based in Frisco, Texas. Open to Principal Full Stack, Platform Engineering and Agentic AI roles, remote or hybrid. The fastest way to reach me is [babatunde.abolaji@outlook.com](mailto:babatunde.abolaji@outlook.com). [Download my resume (PDF)](https://tundeabolaji.info/resume/Tunde-Abolaji-Resume.pdf) or see more at [tundeabolaji.info](https://tundeabolaji.info).
